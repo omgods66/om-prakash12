@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #111827;
+  --muted: #5f6878;
+  --brand: #5b5ce2;
+  --brand-deep: #4546ce;
+  --blue: #246bfd;
+  --paper: #fbfaf7;
+  --line: #e8e7e2;
+}
+
+@theme inline {
+  --font-sans: var(--font-manrope);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-manrope), Arial, sans-serif;
+}
+button, input, textarea { font: inherit; }
+::selection { background: #dcdcff; color: #27286d; }
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(91, 92, 226, .055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(91, 92, 226, .055) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: linear-gradient(to bottom, black 0%, transparent 88%);
+}
+
+.soft-glow {
+  background: radial-gradient(circle, rgba(91, 92, 226, .22) 0%, rgba(91, 92, 226, 0) 68%);
+  filter: blur(12px);
+}
+
+.reveal { animation: reveal .7s cubic-bezier(.2,.7,.2,1) both; }
+.reveal-delay { animation-delay: .12s; }
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { animation: none; }
+}
