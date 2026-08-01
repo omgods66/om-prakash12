@@ -10,12 +10,12 @@ export function Header() {
         className="relative h-12 w-[220px] overflow-hidden"
       >
         <Image
-          src="/web-om-prakash-logo.png"
+          src="/web-om-prakash-logo-v2.png"
           alt="Web Om Prakash"
-          width={698}
-          height={383}
+          width={612}
+          height={408}
           priority
-          className="absolute -left-[5px] -top-[38px] h-auto w-[230px] max-w-none"
+          className="absolute -left-[3px] -top-[44px] h-auto w-[245px] max-w-none"
         />
       </Link>
     </header>
