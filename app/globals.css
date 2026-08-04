@@ -49,3 +49,94 @@ button, input, textarea { font: inherit; }
   html { scroll-behavior: auto; }
   .reveal { animation: none; }
 }
+
+/* Visual shell only: Flodesk's native form, action, fields, tracking and scripts stay intact. */
+.flodesk-shell [data-ff-el="root"] {
+  width: 100% !important;
+  color: #111827 !important;
+  background: transparent !important;
+}
+.flodesk-shell [data-ff-el="root"] [class*="__background"],
+.flodesk-shell [data-ff-el="root"] [class$="__left"] {
+  display: none !important;
+}
+.flodesk-shell [data-ff-el="root"] [class$="__container"],
+.flodesk-shell [data-ff-el="root"] [class$="__wrapper"],
+.flodesk-shell [data-ff-el="root"] [class$="__right"] {
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  display: block !important;
+}
+.flodesk-shell [data-ff-el="root"] [class$="__title"],
+.flodesk-shell [data-ff-el="root"] [class$="__subtitle"] {
+  display: none !important;
+}
+.flodesk-shell [data-ff-el="root"] .fd-form-group {
+  margin-bottom: 16px !important;
+}
+.flodesk-shell [data-ff-el="root"] .fd-form-control {
+  min-height: 56px !important;
+  padding: 17px 16px 8px !important;
+  color: #111827 !important;
+  border: 1px solid #dfe1e6 !important;
+  border-radius: 14px !important;
+  background: #fbfaf7 !important;
+  font-family: var(--font-manrope), Arial, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease !important;
+}
+.flodesk-shell [data-ff-el="root"] .fd-form-control:focus {
+  border-color: #5b5ce2 !important;
+  background: #fff !important;
+  box-shadow: 0 0 0 4px rgba(91, 92, 226, .1) !important;
+}
+.flodesk-shell [data-ff-el="root"] .fd-form-label {
+  padding: 18px 16px !important;
+  color: #727987 !important;
+  font-family: var(--font-manrope), Arial, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  line-height: 20px !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  pointer-events: none !important;
+}
+.flodesk-shell [data-ff-el="root"] .fd-btn {
+  width: 100% !important;
+  min-height: 56px !important;
+  margin-top: 6px !important;
+  padding: 16px 24px !important;
+  color: #fff !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: #5b5ce2 !important;
+  box-shadow: 0 14px 36px rgba(91, 92, 226, .25) !important;
+  font-family: var(--font-manrope), Arial, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  line-height: 24px !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  cursor: pointer !important;
+}
+.flodesk-shell [data-ff-el="root"] .fd-btn:hover {
+  background: #4546ce !important;
+  transform: translateY(-1px) !important;
+}
+.flodesk-shell [data-ff-el="root"] .fd-form-feedback,
+.flodesk-shell [data-ff-el="root"] [class$="__error"] {
+  color: #b42318 !important;
+  font-family: var(--font-manrope), Arial, sans-serif !important;
+}
+.flodesk-shell [data-ff-el="root"] [class$="__success-message"] {
+  color: #111827 !important;
+  font-family: var(--font-manrope), Arial, sans-serif !important;
+}
