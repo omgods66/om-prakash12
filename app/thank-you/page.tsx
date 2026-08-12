@@ -36,7 +36,7 @@ export default function ThankYouPage() {
                 <div className="aspect-[9/16] w-full">
                   <iframe
                     className="h-full w-full"
-                    src="https://www.youtube.com/embed/z78IL4RZmxk"
+                    src="https://www.youtube.com/embed/zjU1hpVnHU4"
                     title="AI marketing consultation welcome video"
                     loading="lazy"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
