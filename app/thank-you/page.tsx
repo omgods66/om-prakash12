@@ -32,11 +32,17 @@ export default function ThankYouPage() {
                   ))}
                 </ul>
               </div>
-              <div className="aspect-video rounded-[22px] bg-[#111827] p-5 text-center shadow-inner">
-                <div className="flex h-full flex-col items-center justify-center rounded-[16px] border border-white/10 bg-[radial-gradient(circle_at_center,rgba(91,92,226,.28),transparent_70%)]">
-                  <span aria-hidden="true" className="flex h-14 w-14 items-center justify-center rounded-full bg-white pl-1 text-xl text-[#5b5ce2] shadow-xl">▶</span>
-                  <p className="mt-4 text-sm font-extrabold text-white">Welcome Video</p>
-                  <p className="mt-1 text-xs text-[#aeb4c0]">Video coming soon</p>
+              <div className="mx-auto w-full max-w-[315px] overflow-hidden rounded-[22px] bg-[#111827] shadow-[0_20px_55px_rgba(17,24,39,.18)]">
+                <div className="aspect-[9/16] w-full">
+                  <iframe
+                    className="h-full w-full"
+                    src="https://www.youtube.com/embed/z78IL4RZmxk"
+                    title="AI marketing consultation welcome video"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    allowFullScreen
+                  />
                 </div>
               </div>
             </div>
@@ -45,7 +51,7 @@ export default function ThankYouPage() {
           <div className="mt-7 rounded-[28px] bg-[#eef0ff] p-7 sm:p-10">
             <h2 className="text-[28px] font-extrabold tracking-[-.04em]">Need to Reach Me?</h2>
             <p className="mx-auto mt-3 max-w-xl leading-7 text-[#5f6878]">If you have any questions before the consultation, feel free to send me a message on WhatsApp. I&apos;ll be happy to help.</p>
-            <a href="https://wa.me/9779865777419" target="_blank" rel="noreferrer" className="mt-6 inline-flex min-h-14 w-full items-center justify-center rounded-full bg-[#197b50] px-7 py-4 text-[15px] font-extrabold text-white shadow-[0_14px_36px_rgba(25,123,80,.2)] transition hover:-translate-y-0.5 hover:bg-[#12653f] focus:outline-none focus:ring-4 focus:ring-[#197b50]/20 sm:w-auto">
+            <a href="https://wa.me/qr/JX5LTPDATUPPF1" target="_blank" rel="noreferrer" className="mt-6 inline-flex min-h-14 w-full items-center justify-center rounded-full bg-[#197b50] px-7 py-4 text-[15px] font-extrabold text-white shadow-[0_14px_36px_rgba(25,123,80,.2)] transition hover:-translate-y-0.5 hover:bg-[#12653f] focus:outline-none focus:ring-4 focus:ring-[#197b50]/20 sm:w-auto">
               Chat with Me on WhatsApp <span aria-hidden="true" className="ml-2">↗</span>
             </a>
           </div>
