@@ -59,7 +59,7 @@ export default function ThankYouPage() {
           <div className="mt-7 rounded-[28px] bg-[#eef0ff] p-7 sm:p-10">
             <h2 className="text-[28px] font-extrabold tracking-[-.04em]">Need to Reach Me?</h2>
             <p className="mx-auto mt-3 max-w-xl leading-7 text-[#5f6878]">If you have any questions before the consultation, feel free to send me a message on WhatsApp. I&apos;ll be happy to help.</p>
-            <a href="https://wa.me/qr/JX5LTPDATUPPF1" target="_blank" rel="noreferrer" aria-label="Chat with me on WhatsApp (opens in a new tab)" className="mt-6 inline-flex min-h-14 w-full items-center justify-center rounded-full bg-[#197b50] px-7 py-4 text-[15px] font-extrabold text-white shadow-[0_14px_36px_rgba(25,123,80,.2)] transition hover:-translate-y-0.5 hover:bg-[#12653f] focus:outline-none focus:ring-4 focus:ring-[#197b50]/20 sm:w-auto">
+            <a href="https://wa.me/message/BZYFN7DF2AT2O1" target="_blank" rel="noreferrer" aria-label="Chat with me on WhatsApp (opens in a new tab)" className="mt-6 inline-flex min-h-14 w-full items-center justify-center rounded-full bg-[#197b50] px-7 py-4 text-[15px] font-extrabold text-white shadow-[0_14px_36px_rgba(25,123,80,.2)] transition hover:-translate-y-0.5 hover:bg-[#12653f] focus:outline-none focus:ring-4 focus:ring-[#197b50]/20 sm:w-auto">
               Chat with Me on WhatsApp <span aria-hidden="true" className="ml-2">↗</span>
             </a>
           </div>
